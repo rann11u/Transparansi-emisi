@@ -1,0 +1,1236 @@
+:root{
+
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+
+    --bg:#f4f7fb;
+    --card:#ffffff;
+
+    --text:#0f172a;
+    --text-light:#64748b;
+
+    --border:#e2e8f0;
+
+    --success:#22c55e;
+    --warning:#f59e0b;
+    --danger:#ef4444;
+
+    --shadow:
+    0 15px 40px rgba(15,23,42,.08);
+}
+
+/* ================================= */
+/* RESET */
+/* ================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:
+    "Inter",
+    "Segoe UI",
+    sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    min-height:100vh;
+}
+
+/* ================================= */
+/* NAVBAR */
+/* ================================= */
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:24px 80px;
+
+    background:white;
+
+    border-bottom:
+    1px solid var(--border);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+}
+
+.logo{
+
+    font-size:24px;
+
+    font-weight:800;
+}
+
+.nav-badge{
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    background:#dbeafe;
+
+    color:var(--primary);
+
+    font-size:14px;
+
+    font-weight:600;
+}
+
+/* ================================= */
+/* HERO */
+/* ================================= */
+
+.hero{
+
+    padding:
+    120px 80px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #ffffff,
+        #eef4ff
+    );
+
+    text-align:center;
+}
+
+.hero-content{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+.badge{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:var(--primary);
+
+    padding:
+    12px 20px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+}
+
+.hero h1{
+
+    font-size:72px;
+
+    font-weight:800;
+
+    margin-bottom:20px;
+
+    color:var(--text);
+}
+
+.hero p{
+
+    font-size:20px;
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    max-width:750px;
+
+    margin:auto;
+}
+
+/* ================================= */
+/* KPI */
+/* ================================= */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(220px,1fr)
+    );
+
+    gap:24px;
+
+    padding:50px 80px;
+}
+
+.card{
+
+    background:var(--card);
+
+    border-radius:24px;
+
+    padding:35px;
+
+    border:
+    1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:
+    translateY(-8px);
+}
+
+.card h3{
+
+    font-size:44px;
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+}
+
+.card p{
+
+    color:var(--text-light);
+
+    font-size:15px;
+}
+
+/* ================================= */
+/* SECTION TITLE */
+/* ================================= */
+
+.section-title{
+
+    font-size:34px;
+
+    margin-bottom:25px;
+
+    font-weight:700;
+}
+
+/* ================================= */
+/* CHART */
+/* ================================= */
+
+.chart-section{
+
+    background:white;
+
+    margin:0 80px 40px;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    border:
+    1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+    min-height:550px;
+
+    position:relative;
+}
+
+.chart-section canvas{
+
+    width:100% !important;
+
+    height:420px !important;
+}
+
+/* ================================= */
+/* PANEL */
+/* ================================= */
+
+.panel-section{
+
+    margin:0 80px;
+}
+
+.panel{
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:35px;
+
+    border:
+    1px solid var(--border);
+
+    box-shadow:var(--shadow);
+}
+
+/* ================================= */
+/* RISK REGION */
+/* ================================= */
+
+.risk-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(250px,1fr)
+    );
+
+    gap:20px;
+}
+
+.risk-card{
+
+    padding:20px;
+
+    border-radius:18px;
+
+    border:
+    1px solid var(--border);
+
+    background:#fafcff;
+
+    transition:.3s;
+}
+
+.risk-card:hover{
+
+    transform:
+    translateY(-5px);
+}
+
+.risk-card h3{
+
+    margin-bottom:10px;
+
+    color:var(--primary);
+}
+
+.risk-status{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    padding:
+    6px 12px;
+
+    border-radius:999px;
+
+    font-size:12px;
+
+    font-weight:700;
+}
+
+.critical{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+}
+
+.warning{
+
+    background:#fef3c7;
+
+    color:#b45309;
+}
+
+.safe{
+
+    background:#dcfce7;
+
+    color:#15803d;
+}
+
+/* ================================= */
+/* INSIGHT */
+/* ================================= */
+
+.insight{
+
+    margin:
+    40px 80px;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:40px;
+
+    border:
+    1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+    line-height:1.9;
+}
+
+#aiInsight{
+
+    color:var(--text-light);
+
+    font-size:17px;
+}
+
+/* ================================= */
+/* RECOMMENDATION */
+/* ================================= */
+
+.recommendation{
+
+    margin:
+    0 80px 60px;
+}
+
+.recommendation-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(260px,1fr)
+    );
+
+    gap:20px;
+}
+
+.recommend-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    border:
+    1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+    line-height:1.7;
+
+    transition:.3s;
+}
+
+.recommend-card:hover{
+
+    transform:
+    translateY(-5px);
+}
+
+/* ================================= */
+/* HEALTH SCORE */
+/* ================================= */
+
+.health-card{
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+
+    color:white;
+}
+
+.health-card h3{
+
+    color:white;
+}
+
+.health-card p{
+
+    color:
+    rgba(
+        255,
+        255,
+        255,
+        .85
+    );
+}
+
+#healthStatus{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    padding:
+    8px 16px;
+
+    border-radius:999px;
+
+    background:
+    rgba(
+        255,
+        255,
+        255,
+        .2
+    );
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+.health-progress{
+
+    margin-top:20px;
+
+    width:100%;
+
+    height:12px;
+
+    background:
+    rgba(
+        255,
+        255,
+        255,
+        .2
+    );
+
+    border-radius:999px;
+
+    overflow:hidden;
+}
+
+.health-fill{
+
+    height:100%;
+
+    width:0%;
+
+    background:white;
+
+    transition:
+    width 1.5s ease;
+}
+
+/* ================================= */
+/* FOOTER */
+/* ================================= */
+
+footer{
+
+    margin-top:80px;
+
+    text-align:center;
+
+    padding:40px;
+
+    color:var(--text-light);
+
+    border-top:
+    1px solid var(--border);
+}
+
+/* ================================= */
+/* MOBILE */
+/* ================================= */
+
+@media(max-width:900px){
+
+    .navbar{
+
+        padding:20px;
+    }
+
+    .hero{
+
+        padding:80px 25px;
+    }
+
+    .hero h1{
+
+        font-size:44px;
+    }
+
+    .hero p{
+
+        font-size:16px;
+    }
+
+    .stats{
+
+        padding:25px;
+    }
+
+    .chart-section{
+
+        margin:20px;
+
+        height:420px;
+    }
+
+    .panel-section{
+
+        margin:20px;
+    }
+
+    .insight{
+
+        margin:20px;
+    }
+
+    .recommendation{
+
+        margin:20px;
+    }
+}
+
+/* ================================= */
+/* NATIONAL STATUS */
+/* ================================= */
+
+.national-status{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:14px 24px;
+
+    border-radius:999px;
+
+    background:white;
+
+    border:1px solid var(--border);
+
+    font-weight:700;
+
+    color:var(--primary);
+
+    box-shadow:var(--shadow);
+}
+
+/* ================================= */
+/* CORRELATION */
+/* ================================= */
+
+#correlationInsight{
+
+    color:var(--text-light);
+
+    line-height:2;
+
+    font-size:16px;
+}
+
+#correlationInsight ul{
+
+    padding-left:20px;
+}
+
+#correlationInsight li{
+
+    margin-bottom:12px;
+}
+
+/* ================================= */
+/* AI REPORT */
+/* ================================= */
+
+.ai-report{
+
+    line-height:2;
+
+    color:var(--text-light);
+
+    font-size:16px;
+}
+
+/* ================================= */
+/* PREDICTION */
+/* ================================= */
+
+.prediction-section{
+
+    margin:
+    40px 80px;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:40px;
+
+    border:
+    1px solid var(--border);
+
+    box-shadow:var(--shadow);
+}
+
+.prediction-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(220px,1fr)
+    );
+
+    gap:20px;
+
+    margin-top:25px;
+}
+
+.prediction-grid input{
+
+    padding:18px;
+
+    border-radius:14px;
+
+    border:
+    1px solid var(--border);
+
+    font-size:15px;
+}
+
+.predict-btn{
+
+    margin-top:25px;
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    padding:
+    16px 28px;
+
+    border-radius:14px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.predict-btn:hover{
+
+    background:
+    var(--primary-dark);
+}
+
+#predictionResult{
+
+    margin-top:25px;
+
+    padding:20px;
+
+    border-radius:16px;
+
+    background:#f8fafc;
+
+    font-size:18px;
+
+    font-weight:700;
+}
+
+/* ================================= */
+/* AI CHAT */
+/* ================================= */
+
+.chat-container{
+
+    margin-top:20px;
+}
+
+.chat-box{
+
+    background:#f8fafc;
+
+    border:
+    1px solid var(--border);
+
+    border-radius:20px;
+
+    height:420px;
+
+    overflow-y:auto;
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.ai-message{
+
+    background:#dbeafe;
+
+    color:#1e3a8a;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    max-width:80%;
+
+    line-height:1.8;
+
+    /* white-space:pre-line; */
+}
+
+.user-message{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    align-self:flex-end;
+
+    max-width:80%;
+
+    line-height:1.8;
+}
+
+.chat-input-area{
+
+    margin-top:20px;
+
+    display:flex;
+
+    gap:15px;
+}
+
+.chat-input-area input{
+
+    flex:1;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    border:
+    1px solid var(--border);
+
+    font-size:15px;
+}
+
+.chat-input-area button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:
+    0 28px;
+
+    border-radius:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.chat-input-area button:hover{
+
+    background:#1d4ed8;
+}
+
+/* ================================= */
+/* VEHICLE MONITORING */
+/* ================================= */
+
+.vehicle-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(320px,1fr)
+    );
+
+    gap:20px;
+}
+
+.vehicle-card{
+
+    background:white;
+
+    border:
+    1px solid var(--border);
+
+    border-radius:22px;
+
+    padding:24px;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+    overflow:hidden;
+}
+
+.vehicle-card:hover{
+
+    transform:
+    translateY(-4px);
+}
+
+.vehicle-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    margin-bottom:10px;
+}
+
+.vehicle-header h3{
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:var(--primary);
+
+    line-height:1.3;
+
+    word-break:break-word;
+}
+
+.vehicle-province{
+
+    color:var(--text-light);
+
+    font-size:14px;
+
+    margin-bottom:22px;
+}
+
+.vehicle-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+}
+
+.vehicle-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px 16px;
+
+    background:#f8fafc;
+
+    border-radius:14px;
+}
+
+.vehicle-item span{
+
+    font-size:14px;
+
+    color:var(--text-light);
+
+    font-weight:500;
+}
+
+.vehicle-item strong{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:var(--text);
+}
+
+.vehicle-status{
+
+    flex-shrink:0;
+
+    padding:
+    7px 14px;
+
+    border-radius:999px;
+
+    font-size:12px;
+
+    font-weight:600;
+}
+
+.high{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+}
+
+.medium{
+
+    background:#fef3c7;
+
+    color:#b45309;
+}
+
+.low{
+
+    background:#dcfce7;
+
+    color:#15803d;
+}
+
+/* ================================= */
+/* CHART FIX */
+/* ================================= */
+
+canvas{
+
+    max-width:100%;
+}
+
+/* ================================= */
+/* LOADING EFFECT */
+/* ================================= */
+
+.card,
+.panel,
+.chart-section,
+.insight,
+.recommend-card{
+
+    animation:
+    fadeUp .6s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(20px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+/* ================================= */
+/* SCROLLBAR */
+/* ================================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2f7;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#cbd5e1;
+
+    border-radius:999px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#94a3b8;
+}
+
+/* ================================= */
+/* NAV MENU */
+/* ================================= */
+
+.nav-menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+}
+
+.nav-menu a{
+
+    text-decoration:none;
+
+    color:var(--text-light);
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s;
+}
+
+.nav-menu a:hover{
+
+    color:var(--primary);
+}
+
+/* ================================= */
+/* GLASS NAVBAR */
+/* ================================= */
+
+.navbar{
+
+    backdrop-filter:blur(14px);
+
+    background:
+    rgba(
+        255,
+        255,
+        255,
+        .85
+    );
+}
+
+.active-nav{
+
+    color:var(--primary)!important;
+
+    font-weight:700!important;
+}
+
+/* ================================= */
+/* MOBILE NAV */
+/* ================================= */
+
+@media(max-width:1100px){
+
+    .nav-menu{
+
+        display:none;
+    }
+}
+
+/* ================================= */
+/* RISK CARD IMPROVEMENT */
+/* ================================= */
+
+.risk-card strong{
+
+    color:var(--primary);
+}
+
+.risk-card{
+
+    line-height:1.8;
+}
+
+/* ================================= */
+/* SECTION SPACING */
+/* ================================= */
+
+.panel-section{
+
+    margin-bottom:40px;
+}
+
+/* ================================= */
+/* KPI NUMBER */
+/* ================================= */
+
+.card h3{
+
+    letter-spacing:-1px;
+}
+
+/* ================================= */
+/* HOVER EFFECT */
+/* ================================= */
+
+.chart-section:hover,
+.panel:hover,
+.insight:hover{
+
+    transform:
+    translateY(-4px);
+
+    transition:.3s;
+}
+
+/* ================================= */
+/* MOBILE IMPROVEMENT */
+/* ================================= */
+
+@media(max-width:768px){
+
+    .stats{
+
+        grid-template-columns:
+        1fr;
+    }
+
+    .hero h1{
+
+        font-size:38px;
+    }
+
+    .section-title{
+
+        font-size:26px;
+    }
+
+    .chart-section{
+
+        padding:25px;
+    }
+}
+

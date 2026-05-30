@@ -1,0 +1,136 @@
+﻿id,tahun,wilayah,provinsi,jumlah_kendaraan,jumlah_industri,suhu,kelembaban,pm25,co2,tipe_wilayah,status_udara,aeis_score,aeis_category
+1,2016,Jakarta,DKI Jakarta,16491682,42543,27.5,76,40.1,18420,Urban,Critical,26.0,Critical
+2,2017,Jakarta,DKI Jakarta,17600000,44210,27.8,75,29.7,19180,Urban,Critical,32.0,Critical
+3,2018,Jakarta,DKI Jakarta,18863763,45800,28.1,74,45.3,21200,Urban,Critical,15.0,Critical
+4,2019,Jakarta,DKI Jakarta,19762763,47215,28.3,73,49.4,22640,Urban,Critical,8.0,Critical
+5,2020,Jakarta,DKI Jakarta,20290000,43900,27.9,75,39.6,19300,Urban,Critical,22.0,Critical
+6,2021,Jakarta,DKI Jakarta,21856081,45120,28.0,74,37.2,20100,Urban,Critical,21.0,Critical
+7,2022,Jakarta,DKI Jakarta,26370000,47800,28.4,73,36.1,21900,Urban,Critical,16.0,Critical
+8,2023,Jakarta,DKI Jakarta,24356667,48630,28.6,72,37.3,22400,Urban,Critical,15.0,Critical
+9,2024,Jakarta,DKI Jakarta,25000000,49200,28.8,72,35.8,22000,Urban,Critical,17.0,Critical
+10,2016,Bogor,Jawa Barat,1234000,4200,23.5,82,18.2,2100,Urban,Warning,86.0,Excellent
+11,2017,Bogor,Jawa Barat,1289000,4420,23.7,81,17.8,2190,Urban,Warning,87.0,Excellent
+12,2018,Bogor,Jawa Barat,1347000,4680,24.0,80,22.1,2380,Urban,Warning,82.0,Excellent
+13,2019,Bogor,Jawa Barat,1411000,4870,24.2,80,24.6,2490,Urban,Warning,80.0,Excellent
+14,2020,Bogor,Jawa Barat,1380000,4510,23.9,81,20.3,2200,Urban,Warning,84.0,Excellent
+15,2021,Bogor,Jawa Barat,1440000,4650,24.0,80,21.5,2310,Urban,Warning,83.0,Excellent
+16,2022,Bogor,Jawa Barat,1510000,4920,24.3,79,23.8,2480,Urban,Warning,81.0,Excellent
+17,2023,Bogor,Jawa Barat,1580000,5100,24.5,79,25.2,2580,Urban,Warning,79.0,Good
+18,2024,Bogor,Jawa Barat,1635000,5280,24.6,79,26.0,2640,Urban,Warning,78.0,Good
+19,2016,Bandung,Jawa Barat,2980000,7820,22.1,73,29.5,5200,Urban,Critical,70.0,Good
+20,2017,Bandung,Jawa Barat,3105000,8140,22.3,72,28.1,5380,Urban,Critical,71.0,Good
+21,2018,Bandung,Jawa Barat,3241000,8530,22.6,71,34.2,5720,Urban,Critical,65.0,Good
+22,2019,Bandung,Jawa Barat,3384000,8860,22.8,71,36.8,5940,Urban,Critical,63.0,Good
+23,2020,Bandung,Jawa Barat,3290000,8210,22.5,72,31.4,5420,Urban,Critical,68.0,Good
+24,2021,Bandung,Jawa Barat,3410000,8440,22.7,71,33.2,5590,Urban,Critical,66.0,Good
+25,2022,Bandung,Jawa Barat,3560000,8890,23.0,70,35.6,5870,Urban,Critical,64.0,Good
+26,2023,Bandung,Jawa Barat,3720000,9210,23.2,70,37.4,6120,Urban,Critical,61.0,Good
+27,2024,Bandung,Jawa Barat,3850000,9480,23.4,69,38.1,6310,Urban,Critical,60.0,Good
+28,2016,Tangerang,Banten,2560000,6340,27.2,75,33.4,7120,Urban,Critical,65.0,Good
+29,2017,Tangerang,Banten,2680000,6590,27.4,74,32.1,7360,Urban,Critical,66.0,Good
+30,2018,Tangerang,Banten,2810000,6870,27.7,73,38.5,7780,Urban,Critical,59.0,Warning
+31,2019,Tangerang,Banten,2950000,7110,27.9,73,41.2,8120,Urban,Critical,56.0,Warning
+32,2020,Tangerang,Banten,2870000,6620,27.6,74,35.7,7440,Urban,Critical,62.0,Good
+33,2021,Tangerang,Banten,3010000,6840,27.7,74,37.1,7710,Urban,Critical,61.0,Good
+34,2022,Tangerang,Banten,3180000,7230,28.0,73,39.4,8080,Urban,Critical,58.0,Warning
+35,2023,Tangerang,Banten,3340000,7520,28.2,72,40.8,8390,Urban,Critical,56.0,Warning
+36,2024,Tangerang,Banten,3480000,7780,28.4,72,41.5,8620,Urban,Critical,55.0,Warning
+37,2016,Bekasi,Jawa Barat,1890000,8420,28.0,74,35.2,8640,Urban,Critical,61.0,Good
+38,2017,Bekasi,Jawa Barat,1980000,8760,28.2,73,34.8,8980,Urban,Critical,61.0,Good
+39,2018,Bekasi,Jawa Barat,2100000,9150,28.5,73,39.6,9520,Urban,Critical,56.0,Warning
+40,2019,Bekasi,Jawa Barat,2230000,9480,28.7,72,42.3,9870,Urban,Critical,53.0,Warning
+41,2020,Bekasi,Jawa Barat,2170000,8820,28.4,73,37.5,9120,Urban,Critical,59.0,Warning
+42,2021,Bekasi,Jawa Barat,2280000,9060,28.5,73,39.1,9360,Urban,Critical,57.0,Warning
+43,2022,Bekasi,Jawa Barat,2420000,9540,28.8,72,41.8,9840,Urban,Critical,54.0,Warning
+44,2023,Bekasi,Jawa Barat,2560000,9890,29.0,71,43.5,10150,Urban,Critical,51.0,Warning
+45,2024,Bekasi,Jawa Barat,2680000,10200,29.1,71,44.2,10420,Urban,Critical,50.0,Warning
+46,2016,Cikarang,Jawa Barat (Kab. Bekasi),412000,4814,28.3,72,36.8,9120,Urban,Critical,61.0,Good
+47,2017,Cikarang,Jawa Barat (Kab. Bekasi),441000,5020,28.5,72,38.2,9480,Urban,Critical,60.0,Good
+48,2018,Cikarang,Jawa Barat (Kab. Bekasi),476000,5280,28.7,71,42.6,10120,Urban,Critical,55.0,Warning
+49,2019,Cikarang,Jawa Barat (Kab. Bekasi),512000,5490,28.9,71,44.8,10560,Urban,Critical,52.0,Warning
+50,2020,Cikarang,Jawa Barat (Kab. Bekasi),488000,5140,28.6,72,40.3,9840,Urban,Critical,57.0,Warning
+51,2021,Cikarang,Jawa Barat (Kab. Bekasi),520000,5320,28.7,71,42.1,10230,Urban,Critical,55.0,Warning
+52,2022,Cikarang,Jawa Barat (Kab. Bekasi),561000,5620,29.0,71,45.3,10780,Urban,Critical,51.0,Warning
+53,2023,Cikarang,Jawa Barat (Kab. Bekasi),598000,5840,29.2,70,47.2,11120,Urban,Critical,49.0,Warning
+54,2024,Cikarang,Jawa Barat (Kab. Bekasi),631000,6050,29.3,70,48.0,11380,Urban,Critical,48.0,Warning
+55,2016,Depok,Jawa Barat,1420000,3180,27.0,77,28.4,4820,Urban,Warning,74.0,Good
+56,2017,Depok,Jawa Barat,1490000,3310,27.2,76,27.9,5010,Urban,Critical,74.0,Good
+57,2018,Depok,Jawa Barat,1570000,3470,27.5,75,32.8,5360,Urban,Critical,69.0,Good
+58,2019,Depok,Jawa Barat,1650000,3600,27.7,75,35.1,5590,Urban,Critical,67.0,Good
+59,2020,Depok,Jawa Barat,1610000,3340,27.4,76,30.4,5120,Urban,Critical,72.0,Good
+60,2021,Depok,Jawa Barat,1690000,3450,27.5,75,32.0,5320,Urban,Critical,70.0,Good
+61,2022,Depok,Jawa Barat,1790000,3640,27.8,74,34.5,5620,Urban,Critical,67.0,Good
+62,2023,Depok,Jawa Barat,1880000,3780,28.0,74,36.2,5860,Urban,Critical,65.0,Good
+63,2024,Depok,Jawa Barat,1960000,3910,28.2,74,37.0,6020,Urban,Critical,64.0,Good
+64,2016,Jawa Tengah,Jawa Tengah,15824000,31420,26.5,75,22.4,12400,Urban,Critical,52.0,Warning
+65,2017,Jawa Tengah,Jawa Tengah,16580000,32810,26.7,74,21.8,12890,Urban,Critical,51.0,Warning
+66,2018,Jawa Tengah,Jawa Tengah,17390000,34250,27.0,73,25.6,13540,Urban,Critical,46.0,Warning
+67,2019,Jawa Tengah,Jawa Tengah,18240000,35640,27.2,73,27.3,14120,Urban,Critical,43.0,Warning
+68,2020,Jawa Tengah,Jawa Tengah,17850000,33120,26.9,74,23.8,13010,Urban,Critical,48.0,Warning
+69,2021,Jawa Tengah,Jawa Tengah,18720000,34290,27.0,73,25.4,13560,Urban,Critical,45.0,Warning
+70,2022,Jawa Tengah,Jawa Tengah,19680000,36180,27.3,72,27.8,14230,Urban,Critical,41.0,Warning
+71,2023,Jawa Tengah,Jawa Tengah,20560000,37640,27.5,72,29.4,14850,Urban,Critical,38.0,Critical
+72,2024,Jawa Tengah,Jawa Tengah,21380000,38920,27.7,71,30.2,15320,Urban,Critical,35.0,Critical
+73,2016,Sulawesi (Makassar),Sulawesi Selatan,3240000,8940,27.8,75,16.4,4320,Non-urban,Warning,82.0,Excellent
+74,2017,Sulawesi (Makassar),Sulawesi Selatan,3390000,9280,28.0,74,15.9,4510,Non-urban,Warning,82.0,Excellent
+75,2018,Sulawesi (Makassar),Sulawesi Selatan,3560000,9840,28.3,73,18.2,4890,Non-urban,Warning,80.0,Excellent
+76,2019,Sulawesi (Makassar),Sulawesi Selatan,3740000,10280,28.5,73,20.1,5180,Non-urban,Critical,77.0,Good
+77,2020,Sulawesi (Makassar),Sulawesi Selatan,3620000,9610,28.2,74,17.8,4840,Non-urban,Warning,80.0,Excellent
+78,2021,Sulawesi (Makassar),Sulawesi Selatan,3810000,9940,28.4,73,19.2,5060,Non-urban,Critical,78.0,Good
+79,2022,Sulawesi (Makassar),Sulawesi Selatan,4020000,10540,28.6,72,21.5,5390,Non-urban,Critical,76.0,Good
+80,2023,Sulawesi (Makassar),Sulawesi Selatan,4230000,11080,28.8,72,23.2,5720,Non-urban,Critical,73.0,Good
+81,2024,Sulawesi (Makassar),Sulawesi Selatan,4420000,11580,29.0,71,24.8,6010,Non-urban,Critical,71.0,Good
+82,2016,Kalimantan (Balikpapan),Kalimantan Timur,2180000,12840,27.5,80,14.2,8920,Non-urban,Critical,78.0,Good
+83,2017,Kalimantan (Balikpapan),Kalimantan Timur,2280000,13200,27.7,79,13.8,9280,Non-urban,Critical,78.0,Good
+84,2018,Kalimantan (Balikpapan),Kalimantan Timur,2390000,13710,28.0,78,16.4,9810,Non-urban,Critical,75.0,Good
+85,2019,Kalimantan (Balikpapan),Kalimantan Timur,2510000,14120,28.2,78,18.1,10240,Non-urban,Critical,72.0,Good
+86,2020,Kalimantan (Balikpapan),Kalimantan Timur,2440000,13420,27.9,79,15.6,9680,Non-urban,Critical,76.0,Good
+87,2021,Kalimantan (Balikpapan),Kalimantan Timur,2570000,13840,28.1,78,17.2,10020,Non-urban,Critical,73.0,Good
+88,2022,Kalimantan (Balikpapan),Kalimantan Timur,2720000,14560,28.4,77,19.4,10680,Non-urban,Critical,70.0,Good
+89,2023,Kalimantan (Balikpapan),Kalimantan Timur,2890000,15120,28.6,77,21.8,11280,Non-urban,Critical,67.0,Good
+90,2024,Kalimantan (Balikpapan),Kalimantan Timur,3040000,15640,28.8,76,22.5,11640,Non-urban,Critical,66.0,Good
+91,2016,Bali (Denpasar),Bali,3620000,2840,27.3,78,10.8,1840,Non-urban,Warning,92.0,Excellent
+92,2017,Bali (Denpasar),Bali,3740000,2910,27.5,77,11.2,1910,Non-urban,Warning,91.0,Excellent
+93,2018,Bali (Denpasar),Bali,3890000,3010,27.7,77,13.6,2030,Non-urban,Warning,89.0,Excellent
+94,2019,Bali (Denpasar),Bali,4040000,3090,27.9,76,19.4,2260,Non-urban,Warning,83.0,Excellent
+95,2020,Bali (Denpasar),Bali,3810000,2620,27.6,78,11.0,1720,Non-urban,Warning,91.0,Excellent
+96,2021,Bali (Denpasar),Bali,4736239,2780,27.7,77,11.8,1840,Non-urban,Warning,90.0,Excellent
+97,2022,Bali (Denpasar),Bali,4505721,2950,27.9,76,13.2,1980,Non-urban,Warning,89.0,Excellent
+98,2023,Bali (Denpasar),Bali,4680000,3040,28.1,76,14.5,2060,Non-urban,Warning,87.0,Excellent
+99,2024,Bali (Denpasar),Bali,4820000,3120,28.2,75,15.0,2110,Non-urban,Warning,87.0,Excellent
+100,2016,Papua (Jayapura),Papua,890000,1120,27.0,83,6.4,540,Non-urban,Safe,100.0,Excellent
+101,2017,Papua (Jayapura),Papua,930000,1150,27.1,82,6.8,570,Non-urban,Safe,99.0,Excellent
+102,2018,Papua (Jayapura),Papua,980000,1190,27.3,82,7.1,600,Non-urban,Safe,99.0,Excellent
+103,2019,Papua (Jayapura),Papua,1030000,1230,27.4,81,7.4,630,Non-urban,Safe,98.0,Excellent
+104,2020,Papua (Jayapura),Papua,1010000,1180,27.2,83,6.9,590,Non-urban,Safe,99.0,Excellent
+105,2021,Papua (Jayapura),Papua,1060000,1210,27.3,82,7.0,610,Non-urban,Safe,99.0,Excellent
+106,2022,Papua (Jayapura),Papua,1291942,1260,27.5,81,7.3,640,Non-urban,Safe,98.0,Excellent
+107,2023,Papua (Jayapura),Papua,1350000,1300,27.6,81,7.6,660,Non-urban,Safe,98.0,Excellent
+108,2024,Papua (Jayapura),Papua,1400000,1340,27.7,80,7.8,680,Non-urban,Safe,98.0,Excellent
+109,2016,NTT (Kupang),Nusa Tenggara Timur,1120000,890,27.9,73,9.2,620,Non-urban,Safe,97.0,Excellent
+110,2017,NTT (Kupang),Nusa Tenggara Timur,1170000,910,28.1,72,9.5,645,Non-urban,Safe,97.0,Excellent
+111,2018,NTT (Kupang),Nusa Tenggara Timur,1230000,940,28.3,72,10.1,680,Non-urban,Safe,96.0,Excellent
+112,2019,NTT (Kupang),Nusa Tenggara Timur,1290000,960,28.5,71,10.6,710,Non-urban,Safe,95.0,Excellent
+113,2020,NTT (Kupang),Nusa Tenggara Timur,1270000,920,28.2,73,9.8,670,Non-urban,Safe,96.0,Excellent
+114,2021,NTT (Kupang),Nusa Tenggara Timur,1330000,950,28.4,72,10.3,695,Non-urban,Safe,96.0,Excellent
+115,2022,NTT (Kupang),Nusa Tenggara Timur,1390000,980,28.6,71,10.8,720,Non-urban,Safe,95.0,Excellent
+116,2023,NTT (Kupang),Nusa Tenggara Timur,1440000,1010,28.8,71,11.2,745,Non-urban,Safe,95.0,Excellent
+117,2024,NTT (Kupang),Nusa Tenggara Timur,1490000,1040,29.0,70,11.6,768,Non-urban,Safe,94.0,Excellent
+118,2016,Riau (Pekanbaru),Riau,3490000,6420,27.6,77,38.4,6120,Urban,Critical,61.0,Good
+119,2017,Riau (Pekanbaru),Riau,3590000,6640,27.8,76,34.6,6380,Urban,Critical,64.0,Good
+120,2018,Riau (Pekanbaru),Riau,3710000,6850,28.0,75,40.2,6650,Urban,Critical,59.0,Warning
+121,2019,Riau (Pekanbaru),Riau,3840000,7120,28.2,74,52.8,7240,Urban,Critical,47.0,Warning
+122,2020,Riau (Pekanbaru),Riau,3870000,6810,27.9,76,24.2,6490,Urban,Critical,73.0,Good
+123,2021,Riau (Pekanbaru),Riau,4066211,7040,28.1,75,32.6,6740,Urban,Critical,65.0,Good
+124,2022,Riau (Pekanbaru),Riau,4180000,7280,28.3,74,36.8,6960,Urban,Critical,61.0,Good
+125,2023,Riau (Pekanbaru),Riau,4290000,7480,28.5,73,48.5,7380,Urban,Critical,50.0,Warning
+126,2024,Riau (Pekanbaru),Riau,4390000,7650,28.6,73,42.3,7140,Urban,Critical,56.0,Warning
+127,2016,Kalsel (Banjarmasin),Kalimantan Selatan,1890000,8240,27.4,79,32.8,7420,Non-urban,Critical,65.0,Good
+128,2017,Kalsel (Banjarmasin),Kalimantan Selatan,1970000,8540,27.6,78,31.4,7680,Non-urban,Critical,66.0,Good
+129,2018,Kalsel (Banjarmasin),Kalimantan Selatan,2060000,8830,27.8,77,36.2,8040,Non-urban,Critical,61.0,Good
+130,2019,Kalsel (Banjarmasin),Kalimantan Selatan,2160000,9150,28.0,76,44.1,8540,Non-urban,Critical,54.0,Warning
+131,2020,Kalsel (Banjarmasin),Kalimantan Selatan,2110000,8760,27.7,78,35.6,8120,Non-urban,Critical,62.0,Good
+132,2021,Kalsel (Banjarmasin),Kalimantan Selatan,2240000,9020,27.9,77,38.4,8380,Non-urban,Critical,59.0,Warning
+133,2022,Kalsel (Banjarmasin),Kalimantan Selatan,2370000,9420,28.2,76,41.6,8780,Non-urban,Critical,55.0,Warning
+134,2023,Kalsel (Banjarmasin),Kalimantan Selatan,2490000,9750,28.4,75,43.8,9050,Non-urban,Critical,53.0,Warning
+135,2024,Kalsel (Banjarmasin),Kalimantan Selatan,2580000,10020,28.5,75,40.9,8820,Non-urban,Critical,55.0,Warning

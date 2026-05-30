@@ -1,0 +1,17 @@
+Berikut adalah analisis data lingkungan yang disajikan:
+
+1.  **Kondisi Lingkungan Nasional:**
+    Skor kesehatan lingkungan nasional saat ini berada pada 54.82, menunjukkan bahwa kondisi lingkungan memerlukan perhatian serius. Rata-rata kadar PM2.5 (27.96) dan CO2 (7294.61) tergolong tinggi. Secara geografis, 9 wilayah dikategorikan kritis dan 1 wilayah peringatan, mengindikasikan masalah pencemaran yang meluas di berbagai daerah. Tren dari tahun 2016 hingga 2024 menunjukkan penurunan skor AEIS (dari 71.33 menjadi 62.27), mengindikasikan bahwa kualitas lingkungan secara keseluruhan memburuk, seiring dengan peningkatan kadar PM2.5 dan CO2.
+
+2.  **Perbedaan Wilayah Urban dan Rural:**
+    Terdapat disparitas signifikan antara wilayah perkotaan (urban) dan pedesaan (rural). Wilayah urban mencatat kadar PM2.5 rata-rata 34.76 µg/m³ dan CO2 9172.22 ppm, yang jauh lebih tinggi dibandingkan wilayah rural dengan PM2.5 17.76 µg/m³ dan CO2 4478.2 ppm. Hal ini menyoroti bahwa aktivitas di perkotaan menjadi penyumbang utama polusi udara.
+
+3.  **Faktor Risiko Utama:**
+    Lima wilayah dengan risiko tertinggi—Jakarta, Jawa Tengah, Cikarang, Bekasi, dan Kalimantan Selatan (Banjarmasin)—semuanya berstatus "Critical", dengan mayoritas merupakan daerah perkotaan atau industri padat. Data korelasi menunjukkan bahwa emisi CO2 memiliki hubungan sangat kuat dengan jumlah industri (0.89) dan jumlah kendaraan (0.77). PM2.5 juga berkorelasi positif dengan CO2 (0.6) serta aktivitas industri (0.27) dan kendaraan (0.17), mengidentifikasi aktivitas industri dan transportasi sebagai faktor risiko utama pencemaran.
+
+4.  **Rekomendasi Keberlanjutan:**
+    Untuk mengatasi tantangan lingkungan ini, direkomendasikan:
+    *   Menerapkan regulasi emisi yang lebih ketat pada sektor industri dan transportasi.
+    *   Mendorong transisi ke transportasi berkelanjutan (publik, rendah emisi) dan memperbanyak ruang hijau di perkotaan.
+    *   Mengembangkan sumber energi terbarukan dan meningkatkan efisiensi energi.
+    *   Melakukan intervensi terarah pada 9 wilayah kritis yang teridentifikasi.

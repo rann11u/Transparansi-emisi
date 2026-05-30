@@ -1,0 +1,198 @@
+{
+    "environmental_health_score": 54.82,
+    "avg_pm25": 27.96,
+    "avg_co2": 7294.61,
+    "critical_regions": 9,
+    "warning_regions": 1,
+    "safe_regions": 2,
+    "urban_pm25": 34.76,
+    "rural_pm25": 17.76,
+    "urban_co2": 9172.22,
+    "rural_co2": 4478.2,
+    "top_risk_regions": [
+        {
+            "wilayah": "Jakarta",
+            "provinsi": "DKI Jakarta",
+            "aeis_score": 19.11,
+            "status_udara": "Critical"
+        },
+        {
+            "wilayah": "Jawa Tengah",
+            "provinsi": "Jawa Tengah",
+            "aeis_score": 44.33,
+            "status_udara": "Critical"
+        },
+        {
+            "wilayah": "Cikarang",
+            "provinsi": "Jawa Barat (Kab. Bekasi)",
+            "aeis_score": 54.22,
+            "status_udara": "Critical"
+        },
+        {
+            "wilayah": "Bekasi",
+            "provinsi": "Jawa Barat",
+            "aeis_score": 55.78,
+            "status_udara": "Critical"
+        },
+        {
+            "wilayah": "Kalsel (Banjarmasin)",
+            "provinsi": "Kalimantan Selatan",
+            "aeis_score": 58.89,
+            "status_udara": "Critical"
+        }
+    ],
+    "trend": [
+        {
+            "tahun": 2016,
+            "pm25": 24.81,
+            "co2": 6506.67,
+            "aeis_score": 71.33
+        },
+        {
+            "tahun": 2017,
+            "pm25": 23.57,
+            "co2": 6763.0,
+            "aeis_score": 71.93
+        },
+        {
+            "tahun": 2018,
+            "pm25": 28.17,
+            "co2": 7221.33,
+            "aeis_score": 67.07
+        },
+        {
+            "tahun": 2019,
+            "pm25": 31.6,
+            "co2": 7608.67,
+            "aeis_score": 63.2
+        },
+        {
+            "tahun": 2020,
+            "pm25": 25.33,
+            "co2": 6904.0,
+            "aeis_score": 69.93
+        },
+        {
+            "tahun": 2021,
+            "pm25": 26.94,
+            "co2": 7168.33,
+            "aeis_score": 67.87
+        },
+        {
+            "tahun": 2022,
+            "pm25": 28.99,
+            "co2": 7596.67,
+            "aeis_score": 65.07
+        },
+        {
+            "tahun": 2023,
+            "pm25": 31.17,
+            "co2": 7891.0,
+            "aeis_score": 62.47
+        },
+        {
+            "tahun": 2024,
+            "pm25": 31.05,
+            "co2": 7991.87,
+            "aeis_score": 62.27
+        }
+    ],
+    "correlation": {
+        "jumlah_kendaraan": {
+            "jumlah_kendaraan": 1.0,
+            "jumlah_industri": 0.96,
+            "pm25": 0.17,
+            "co2": 0.77
+        },
+        "jumlah_industri": {
+            "jumlah_kendaraan": 0.96,
+            "jumlah_industri": 1.0,
+            "pm25": 0.27,
+            "co2": 0.89
+        },
+        "pm25": {
+            "jumlah_kendaraan": 0.17,
+            "jumlah_industri": 0.27,
+            "pm25": 1.0,
+            "co2": 0.6
+        },
+        "co2": {
+            "jumlah_kendaraan": 0.77,
+            "jumlah_industri": 0.89,
+            "pm25": 0.6,
+            "co2": 1.0
+        }
+    },
+    "vehicle_monitoring": [
+        {
+            "wilayah": "Jakarta",
+            "provinsi": "DKI Jakarta",
+            "jumlah_kendaraan": 21176772.888888888,
+            "jumlah_industri": 46046.444444444445,
+            "activity_status": "High"
+        },
+        {
+            "wilayah": "Jawa Tengah",
+            "provinsi": "Jawa Tengah",
+            "jumlah_kendaraan": 18469333.333333332,
+            "jumlah_industri": 34918.88888888889,
+            "activity_status": "High"
+        },
+        {
+            "wilayah": "Bali (Denpasar)",
+            "provinsi": "Bali",
+            "jumlah_kendaraan": 4204662.222222222,
+            "jumlah_industri": 2928.8888888888887,
+            "activity_status": "Low"
+        },
+        {
+            "wilayah": "Riau (Pekanbaru)",
+            "provinsi": "Riau",
+            "jumlah_kendaraan": 3936245.6666666665,
+            "jumlah_industri": 7032.222222222223,
+            "activity_status": "Low"
+        },
+        {
+            "wilayah": "Sulawesi (Makassar)",
+            "provinsi": "Sulawesi Selatan",
+            "jumlah_kendaraan": 3781111.111111111,
+            "jumlah_industri": 10121.111111111111,
+            "activity_status": "Low"
+        },
+        {
+            "wilayah": "Bandung",
+            "provinsi": "Jawa Barat",
+            "jumlah_kendaraan": 3393333.3333333335,
+            "jumlah_industri": 8620.0,
+            "activity_status": "Low"
+        },
+        {
+            "wilayah": "Tangerang",
+            "provinsi": "Banten",
+            "jumlah_kendaraan": 2986666.6666666665,
+            "jumlah_industri": 6988.888888888889,
+            "activity_status": "Low"
+        },
+        {
+            "wilayah": "Kalimantan (Balikpapan)",
+            "provinsi": "Kalimantan Timur",
+            "jumlah_kendaraan": 2557777.777777778,
+            "jumlah_industri": 14050.0,
+            "activity_status": "Low"
+        },
+        {
+            "wilayah": "Bekasi",
+            "provinsi": "Jawa Barat",
+            "jumlah_kendaraan": 2256666.6666666665,
+            "jumlah_industri": 9257.777777777777,
+            "activity_status": "Low"
+        },
+        {
+            "wilayah": "Kalsel (Banjarmasin)",
+            "provinsi": "Kalimantan Selatan",
+            "jumlah_kendaraan": 2207777.777777778,
+            "jumlah_industri": 9081.111111111111,
+            "activity_status": "Low"
+        }
+    ]
+}

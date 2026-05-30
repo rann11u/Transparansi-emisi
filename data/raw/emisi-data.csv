@@ -1,0 +1,136 @@
+No,Tahun,Wilayah,Provinsi,Jumlah Kendaraan (unit),Jumlah Industri Aktif (unit),Suhu Rata-rata (°C),Kelembaban (%),PM2.5 (µg/m³),CO2 Equiv. Emisi Transportasi (Ton/Tahun),Tipe Wilayah
+1,2016,Jakarta,DKI Jakarta,16491682,42543,27.5,76,40.1,18420,Urban
+2,2017,Jakarta,DKI Jakarta,17600000,44210,27.8,75,29.7,19180,Urban
+3,2018,Jakarta,DKI Jakarta,18863763,45800,28.1,74,45.3,21200,Urban
+4,2019,Jakarta,DKI Jakarta,19762763,47215,28.3,73,49.4,22640,Urban
+5,2020,Jakarta,DKI Jakarta,20290000,43900,27.9,75,39.6,19300,Urban
+6,2021,Jakarta,DKI Jakarta,21856081,45120,28,74,37.2,20100,Urban
+7,2022,Jakarta,DKI Jakarta,26370000,47800,28.4,73,36.1,21900,Urban
+8,2023,Jakarta,DKI Jakarta,24356667,48630,28.6,72,37.3,22400,Urban
+9,2024,Jakarta,DKI Jakarta,25000000,49200,28.8,72,35.8,22000,Urban
+10,2016,Bogor,Jawa Barat,1234000,4200,23.5,82,18.2,2100,Urban
+11,2017,Bogor,Jawa Barat,1289000,4420,23.7,81,17.8,2190,Urban
+12,2018,Bogor,Jawa Barat,1347000,4680,24,80,22.1,2380,Urban
+13,2019,Bogor,Jawa Barat,1411000,4870,24.2,80,24.6,2490,Urban
+14,2020,Bogor,Jawa Barat,1380000,4510,23.9,81,20.3,2200,Urban
+15,2021,Bogor,Jawa Barat,1440000,4650,24,80,21.5,2310,Urban
+16,2022,Bogor,Jawa Barat,1510000,4920,24.3,79,23.8,2480,Urban
+17,2023,Bogor,Jawa Barat,1580000,5100,24.5,79,25.2,2580,Urban
+18,2024,Bogor,Jawa Barat,1635000,5280,24.6,79,26,2640,Urban
+19,2016,Bandung,Jawa Barat,2980000,7820,22.1,73,29.5,5200,Urban
+20,2017,Bandung,Jawa Barat,3105000,8140,22.3,72,28.1,5380,Urban
+21,2018,Bandung,Jawa Barat,3241000,8530,22.6,71,34.2,5720,Urban
+22,2019,Bandung,Jawa Barat,3384000,8860,22.8,71,36.8,5940,Urban
+23,2020,Bandung,Jawa Barat,3290000,8210,22.5,72,31.4,5420,Urban
+24,2021,Bandung,Jawa Barat,3410000,8440,22.7,71,33.2,5590,Urban
+25,2022,Bandung,Jawa Barat,3560000,8890,23,70,35.6,5870,Urban
+26,2023,Bandung,Jawa Barat,3720000,9210,23.2,70,37.4,6120,Urban
+27,2024,Bandung,Jawa Barat,3850000,9480,23.4,69,38.1,6310,Urban
+28,2016,Tangerang,Banten,2560000,6340,27.2,75,33.4,7120,Urban
+29,2017,Tangerang,Banten,2680000,6590,27.4,74,32.1,7360,Urban
+30,2018,Tangerang,Banten,2810000,6870,27.7,73,38.5,7780,Urban
+31,2019,Tangerang,Banten,2950000,7110,27.9,73,41.2,8120,Urban
+32,2020,Tangerang,Banten,2870000,6620,27.6,74,35.7,7440,Urban
+33,2021,Tangerang,Banten,3010000,6840,27.7,74,37.1,7710,Urban
+34,2022,Tangerang,Banten,3180000,7230,28,73,39.4,8080,Urban
+35,2023,Tangerang,Banten,3340000,7520,28.2,72,40.8,8390,Urban
+36,2024,Tangerang,Banten,3480000,7780,28.4,72,41.5,8620,Urban
+37,2016,Bekasi,Jawa Barat,1890000,8420,28,74,35.2,8640,Urban
+38,2017,Bekasi,Jawa Barat,1980000,8760,28.2,73,34.8,8980,Urban
+39,2018,Bekasi,Jawa Barat,2100000,9150,28.5,73,39.6,9520,Urban
+40,2019,Bekasi,Jawa Barat,2230000,9480,28.7,72,42.3,9870,Urban
+41,2020,Bekasi,Jawa Barat,2170000,8820,28.4,73,37.5,9120,Urban
+42,2021,Bekasi,Jawa Barat,2280000,9060,28.5,73,39.1,9360,Urban
+43,2022,Bekasi,Jawa Barat,2420000,9540,28.8,72,41.8,9840,Urban
+44,2023,Bekasi,Jawa Barat,2560000,9890,29,71,43.5,10150,Urban
+45,2024,Bekasi,Jawa Barat,2680000,10200,29.1,71,44.2,10420,Urban
+46,2016,Cikarang,Jawa Barat (Kab. Bekasi),412000,4814,28.3,72,36.8,9120,Urban
+47,2017,Cikarang,Jawa Barat (Kab. Bekasi),441000,5020,28.5,72,38.2,9480,Urban
+48,2018,Cikarang,Jawa Barat (Kab. Bekasi),476000,5280,28.7,71,42.6,10120,Urban
+49,2019,Cikarang,Jawa Barat (Kab. Bekasi),512000,5490,28.9,71,44.8,10560,Urban
+50,2020,Cikarang,Jawa Barat (Kab. Bekasi),488000,5140,28.6,72,40.3,9840,Urban
+51,2021,Cikarang,Jawa Barat (Kab. Bekasi),520000,5320,28.7,71,42.1,10230,Urban
+52,2022,Cikarang,Jawa Barat (Kab. Bekasi),561000,5620,29,71,45.3,10780,Urban
+53,2023,Cikarang,Jawa Barat (Kab. Bekasi),598000,5840,29.2,70,47.2,11120,Urban
+54,2024,Cikarang,Jawa Barat (Kab. Bekasi),631000,6050,29.3,70,48,11380,Urban
+55,2016,Depok,Jawa Barat,1420000,3180,27,77,28.4,4820,Urban
+56,2017,Depok,Jawa Barat,1490000,3310,27.2,76,27.9,5010,Urban
+57,2018,Depok,Jawa Barat,1570000,3470,27.5,75,32.8,5360,Urban
+58,2019,Depok,Jawa Barat,1650000,3600,27.7,75,35.1,5590,Urban
+59,2020,Depok,Jawa Barat,1610000,3340,27.4,76,30.4,5120,Urban
+60,2021,Depok,Jawa Barat,1690000,3450,27.5,75,32,5320,Urban
+61,2022,Depok,Jawa Barat,1790000,3640,27.8,74,34.5,5620,Urban
+62,2023,Depok,Jawa Barat,1880000,3780,28,74,36.2,5860,Urban
+63,2024,Depok,Jawa Barat,1960000,3910,28.2,74,37,6020,Urban
+64,2016,Jawa Tengah,Jawa Tengah,15824000,31420,26.5,75,22.4,12400,Urban
+65,2017,Jawa Tengah,Jawa Tengah,16580000,32810,26.7,74,21.8,12890,Urban
+66,2018,Jawa Tengah,Jawa Tengah,17390000,34250,27,73,25.6,13540,Urban
+67,2019,Jawa Tengah,Jawa Tengah,18240000,35640,27.2,73,27.3,14120,Urban
+68,2020,Jawa Tengah,Jawa Tengah,17850000,33120,26.9,74,23.8,13010,Urban
+69,2021,Jawa Tengah,Jawa Tengah,18720000,34290,27,73,25.4,13560,Urban
+70,2022,Jawa Tengah,Jawa Tengah,19680000,36180,27.3,72,27.8,14230,Urban
+71,2023,Jawa Tengah,Jawa Tengah,20560000,37640,27.5,72,29.4,14850,Urban
+72,2024,Jawa Tengah,Jawa Tengah,21380000,38920,27.7,71,30.2,15320,Urban
+73,2016,Sulawesi (Makassar),Sulawesi Selatan,3240000,8940,27.8,75,16.4,4320,Non-urban
+74,2017,Sulawesi (Makassar),Sulawesi Selatan,3390000,9280,28,74,15.9,4510,Non-urban
+75,2018,Sulawesi (Makassar),Sulawesi Selatan,3560000,9840,28.3,73,18.2,4890,Non-urban
+76,2019,Sulawesi (Makassar),Sulawesi Selatan,3740000,10280,28.5,73,20.1,5180,Non-urban
+77,2020,Sulawesi (Makassar),Sulawesi Selatan,3620000,9610,28.2,74,17.8,4840,Non-urban
+78,2021,Sulawesi (Makassar),Sulawesi Selatan,3810000,9940,28.4,73,19.2,5060,Non-urban
+79,2022,Sulawesi (Makassar),Sulawesi Selatan,4020000,10540,28.6,72,21.5,5390,Non-urban
+80,2023,Sulawesi (Makassar),Sulawesi Selatan,4230000,11080,28.8,72,23.2,5720,Non-urban
+81,2024,Sulawesi (Makassar),Sulawesi Selatan,4420000,11580,29,71,24.8,6010,Non-urban
+82,2016,Kalimantan (Balikpapan),Kalimantan Timur,2180000,12840,27.5,80,14.2,8920,Non-urban
+83,2017,Kalimantan (Balikpapan),Kalimantan Timur,2280000,13200,27.7,79,13.8,9280,Non-urban
+84,2018,Kalimantan (Balikpapan),Kalimantan Timur,2390000,13710,28,78,16.4,9810,Non-urban
+85,2019,Kalimantan (Balikpapan),Kalimantan Timur,2510000,14120,28.2,78,18.1,10240,Non-urban
+86,2020,Kalimantan (Balikpapan),Kalimantan Timur,2440000,13420,27.9,79,15.6,9680,Non-urban
+87,2021,Kalimantan (Balikpapan),Kalimantan Timur,2570000,13840,28.1,78,17.2,10020,Non-urban
+88,2022,Kalimantan (Balikpapan),Kalimantan Timur,2720000,14560,28.4,77,19.4,10680,Non-urban
+89,2023,Kalimantan (Balikpapan),Kalimantan Timur,2890000,15120,28.6,77,21.8,11280,Non-urban
+90,2024,Kalimantan (Balikpapan),Kalimantan Timur,3040000,15640,28.8,76,22.5,11640,Non-urban
+91,2016,Bali (Denpasar),Bali,3620000,2840,27.3,78,10.8,1840,Non-urban
+92,2017,Bali (Denpasar),Bali,3740000,2910,27.5,77,11.2,1910,Non-urban
+93,2018,Bali (Denpasar),Bali,3890000,3010,27.7,77,13.6,2030,Non-urban
+94,2019,Bali (Denpasar),Bali,4040000,3090,27.9,76,19.4,2260,Non-urban
+95,2020,Bali (Denpasar),Bali,3810000,2620,27.6,78,11,1720,Non-urban
+96,2021,Bali (Denpasar),Bali,4736239,2780,27.7,77,11.8,1840,Non-urban
+97,2022,Bali (Denpasar),Bali,4505721,2950,27.9,76,13.2,1980,Non-urban
+98,2023,Bali (Denpasar),Bali,4680000,3040,28.1,76,14.5,2060,Non-urban
+99,2024,Bali (Denpasar),Bali,4820000,3120,28.2,75,15,2110,Non-urban
+100,2016,Papua (Jayapura),Papua,890000,1120,27,83,6.4,540,Non-urban
+101,2017,Papua (Jayapura),Papua,930000,1150,27.1,82,6.8,570,Non-urban
+102,2018,Papua (Jayapura),Papua,980000,1190,27.3,82,7.1,600,Non-urban
+103,2019,Papua (Jayapura),Papua,1030000,1230,27.4,81,7.4,630,Non-urban
+104,2020,Papua (Jayapura),Papua,1010000,1180,27.2,83,6.9,590,Non-urban
+105,2021,Papua (Jayapura),Papua,1060000,1210,27.3,82,7,610,Non-urban
+106,2022,Papua (Jayapura),Papua,1291942,1260,27.5,81,7.3,640,Non-urban
+107,2023,Papua (Jayapura),Papua,1350000,1300,27.6,81,7.6,660,Non-urban
+108,2024,Papua (Jayapura),Papua,1400000,1340,27.7,80,7.8,680,Non-urban
+109,2016,NTT (Kupang),Nusa Tenggara Timur,1120000,890,27.9,73,9.2,620,Non-urban
+110,2017,NTT (Kupang),Nusa Tenggara Timur,1170000,910,28.1,72,9.5,645,Non-urban
+111,2018,NTT (Kupang),Nusa Tenggara Timur,1230000,940,28.3,72,10.1,680,Non-urban
+112,2019,NTT (Kupang),Nusa Tenggara Timur,1290000,960,28.5,71,10.6,710,Non-urban
+113,2020,NTT (Kupang),Nusa Tenggara Timur,1270000,920,28.2,73,9.8,670,Non-urban
+114,2021,NTT (Kupang),Nusa Tenggara Timur,1330000,950,28.4,72,10.3,695,Non-urban
+115,2022,NTT (Kupang),Nusa Tenggara Timur,1390000,980,28.6,71,10.8,720,Non-urban
+116,2023,NTT (Kupang),Nusa Tenggara Timur,1440000,1010,28.8,71,11.2,745,Non-urban
+117,2024,NTT (Kupang),Nusa Tenggara Timur,1490000,1040,29,70,11.6,768,Non-urban
+118,2016,Riau (Pekanbaru),Riau,3490000,6420,27.6,77,38.4,6120,Urban
+119,2017,Riau (Pekanbaru),Riau,3590000,6640,27.8,76,34.6,6380,Urban
+120,2018,Riau (Pekanbaru),Riau,3710000,6850,28,75,40.2,6650,Urban
+121,2019,Riau (Pekanbaru),Riau,3840000,7120,28.2,74,52.8,7240,Urban
+122,2020,Riau (Pekanbaru),Riau,3870000,6810,27.9,76,24.2,6490,Urban
+123,2021,Riau (Pekanbaru),Riau,4066211,7040,28.1,75,32.6,6740,Urban
+124,2022,Riau (Pekanbaru),Riau,4180000,7280,28.3,74,36.8,6960,Urban
+125,2023,Riau (Pekanbaru),Riau,4290000,7480,28.5,73,48.5,7380,Urban
+126,2024,Riau (Pekanbaru),Riau,4390000,7650,28.6,73,42.3,7140,Urban
+127,2016,Kalsel (Banjarmasin),Kalimantan Selatan,1890000,8240,27.4,79,32.8,7420,Non-urban
+128,2017,Kalsel (Banjarmasin),Kalimantan Selatan,1970000,8540,27.6,78,31.4,7680,Non-urban
+129,2018,Kalsel (Banjarmasin),Kalimantan Selatan,2060000,8830,27.8,77,36.2,8040,Non-urban
+130,2019,Kalsel (Banjarmasin),Kalimantan Selatan,2160000,9150,28,76,44.1,8540,Non-urban
+131,2020,Kalsel (Banjarmasin),Kalimantan Selatan,2110000,8760,27.7,78,35.6,8120,Non-urban
+132,2021,Kalsel (Banjarmasin),Kalimantan Selatan,2240000,9020,27.9,77,38.4,8380,Non-urban
+133,2022,Kalsel (Banjarmasin),Kalimantan Selatan,2370000,9420,28.2,76,41.6,8780,Non-urban
+134,2023,Kalsel (Banjarmasin),Kalimantan Selatan,2490000,9750,28.4,75,43.8,9050,Non-urban
+135,2024,Kalsel (Banjarmasin),Kalimantan Selatan,2580000,10020,28.5,75,40.9,8820,Non-urban
